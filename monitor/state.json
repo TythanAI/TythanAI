@@ -17,7 +17,7 @@
   "ton-blockchain/nominator-pool@main": "2f35c36b5ad662f10fd7b01ef780c3f1949c399d",
   "ton-blockchain/token-contract@main": "1182ad99413242f09925d50e70ccb7e0e09f94d4",
   "ton-blockchain/ton@master": "99143587e6babb2e577eadea0fc741cb1b413fab",
-  "ton-blockchain/ton@testnet": "cc9f05aa61a9b7f932e1efc8cd43f53e816f784b",
+  "ton-blockchain/ton@testnet": "0cf60d6902affaf0b8b4915e6179ca459fb346ab",
   "ton-blockchain/wallet-contract@main": "68b56dc0f7f6a9d41a190a4c91f6dc68b18f0600",
   "toncenter/pytonlib@main": "391861fec0602f0f0ddd86312089eb28e07246f2",
   "toncenter/ton-http-api@master": "4b4e54fc2045a1d708cf98f91648a6927e1faa24",
