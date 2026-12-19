@@ -10,7 +10,7 @@
     "ton-blockchain/tg-wallet-contract",
     "ton-blockchain/wallet-contract-v5"
   ],
-  "ton-blockchain/bug-bounty@main": "884787f3bf8d367471d337de7c216b04875d17cc",
+  "ton-blockchain/bug-bounty@main": "521978ceeb72f4704bb68139ebc69cc4f504aa2d",
   "ton-blockchain/dns-contract@main": "d08131031fb659d2826cccc417ddd9b98476f814",
   "ton-blockchain/multisig-contract@master": "ef8633e284d7d8594f6240c105fd5b31e9412849",
   "ton-blockchain/mytonctrl@master": "4847a356efcdf9bed5ab98c1b7d632b61323dd0d",
